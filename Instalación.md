@@ -1,0 +1,1 @@
+En esta página podemos encontrar la información necesaria, así como los pasos a seguir para realizar la instalación del software de la compañía. Cualquier duda, enviarla a jvaldesc1@toluca.tecnm.mx
